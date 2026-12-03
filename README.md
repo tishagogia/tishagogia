@@ -18,7 +18,7 @@
 
 Final-year IT student at **TSEC, Mumbai** (CGPA 8.1). I'm an **AI Engineer Intern at Sapio Analytics**, where I work on the tool and orchestration layer of a multi-agent platform. Before that I built a MERN operations platform with a PERT/CPM scheduler (Cpiombo Servtec) and a browser debugger for ESP32 boards (SmowCode).
 
-**Looking for:** full-time roles from 2027 in AI engineering, backend, or solutions.
+**Looking for:** full-time roles from 2027 in AI engineering, backend,product engineering or solutions.
 
 ---
 
@@ -48,7 +48,7 @@ flowchart LR
 | **[LoanGuard AI](https://github.com/tishagogia/REPO-NAME)** | Credit risk system that returns Approve / Review / Decline, explains each decision with SHAP and LIME, and sends uncertain cases to a human. | Python · XGBoost · FastAPI · MLflow |
 | **[AI E-commerce Harness](https://github.com/tishagogia/REPO-NAME)** | Agent for product questions, orders and tracking. LangGraph routing, RAG, human approval before orders. | LangGraph · FastAPI · ChromaDB · Docker |
 | **[Space-Weather Risk Pricing](https://github.com/tishagogia/Codeissance)** | Prices an insurance product for space-weather events from satellite sensor data. **Codeissance 2025, Top 4.** | Python · Jupyter |
-| **[Mental Health Advisor](https://github.com/tishagogia/Mental-Health-Advisor-app)** | Mood tracking, self-assessments and coping strategies. | Java |
+
 
 <details>
 <summary><b>🛠 Tech I use (click to expand)</b></summary>
@@ -112,4 +112,4 @@ flowchart LR
 
 Building something with agents, or want to compare notes on ML explainability? [Open an issue here](https://github.com/tishagogia/tishagogia/issues/new?title=Hi+Tisha&body=I+found+your+profile+because...) and I'll reply.
 
-Outside code, I write poems and play guitar.
+
