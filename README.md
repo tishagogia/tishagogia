@@ -16,7 +16,7 @@
 
 ### 👋 About me
 
-Final-year IT student at **TSEC, Mumbai** (CGPA 8.1). I'm an **AI Engineer Intern at Sapio Analytics**, where I work on the tool and orchestration layer of a multi-agent platform. Before that I built a MERN operations platform with a PERT/CPM scheduler (Cpiombo Servtec) and a browser debugger for ESP32 boards (SmowCode).
+Final-year IT student at **TSEC, Mumbai**. I'm an **AI Engineer Intern at Sapio Analytics**, where I work on the tool and orchestration layer of a multi-agent platform. Before that I built a MERN operations platform with a PERT/CPM scheduler (Cpiombo Servtec) and a browser debugger for ESP32 boards (SmowCode).
 
 **Looking for:** full-time roles from 2027 in AI engineering, backend,product engineering or solutions.
 
