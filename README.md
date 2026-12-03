@@ -110,6 +110,6 @@ flowchart LR
 
 ### 💬 Say hi
 
-Building something with agents, or want to compare notes on ML explainability? [Open an issue here](https://github.com/tishagogia/tishagogia/issues/new?title=Hi+Tisha&body=I+found+your+profile+because...) and I'll reply.
+Whether you're building with AI, thinking about product, exploring the intersection of tech and non-tech, or working on something totally different—I’d love to hear about it! Let's connect: drop a quick note here and tell me what you're up to.
 
 
